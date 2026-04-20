@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "87481416848",
+    "firebase_url": "https://ashokanews-default-rtdb.firebaseio.com",
+    "project_id": "ashokanews",
+    "storage_bucket": "ashokanews.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:87481416848:android:5ec303ecd2daab36b66c15",
+        "android_client_info": {
+          "package_name": "com.ashokanews.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQaSdNtbH8rI5gLUKbyo1GqUkv_wBgzwY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:87481416848:android:5c6ad95117c32936b66c15",
+        "android_client_info": {
+          "package_name": "com.example.college_news"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQaSdNtbH8rI5gLUKbyo1GqUkv_wBgzwY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

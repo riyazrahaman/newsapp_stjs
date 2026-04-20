@@ -1,0 +1,64 @@
+name: college_news
+description: Ashoka News — Stay updated with campus news
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^2.24.2
+  cloud_firestore: ^4.14.0
+  firebase_storage: ^11.6.0
+  firebase_messaging: ^14.7.10
+  flutter_local_notifications: ^17.2.4
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+
+  # Navigation
+  go_router: ^13.0.1
+
+  # UI & UX
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  timeago: ^3.6.1
+  share_plus: ^7.2.1
+
+  # Utilities
+  shared_preferences: ^2.2.2
+  uuid: ^4.3.3
+
+  # Fonts & Icons
+  google_fonts: ^6.1.0
+  flutter_animate: ^4.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  # App icon generator
+  flutter_launcher_icons: ^0.13.1
+
+# ── App Icon Configuration ──────────────────────────────────────────────────
+# Run: flutter pub run flutter_launcher_icons
+# This replaces the Flutter default icon with Ashoka logo
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/ashoka_logo.png"
+  adaptive_icon_background: "#6B1F1F"   # Ashoka maroon background
+  adaptive_icon_foreground: "assets/images/ashoka_logo.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+
